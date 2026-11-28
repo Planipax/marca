@@ -1,0 +1,15 @@
+{
+ "tipo": "reel",
+ "sha256": "692389eff7a86153fdefe42cc3b18e65280d4b1283195cf42d622e4d8a236ddc",
+ "ficheiros": [
+  "reel.mp4",
+  "capa.png",
+  "folha.png"
+ ],
+ "duracao": 43.73,
+ "falhas": [],
+ "motor_sha256": "2db50a58d2076bd1e47399442b730d3d2b23d80815df16ff6fa567d96b956427",
+ "voz": "elevenlabs",
+ "playwright": "1.56.0",
+ "piper": "1.8.0"
+}
