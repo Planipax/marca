@@ -1,0 +1,9 @@
+{
+ "sha256": "27bd12d54b80cb40a85d651582c806999587c984bc0e2e4ad5e8eaa97f71214b",
+ "slides": 1,
+ "ficheiros": [
+  "slide01.png"
+ ],
+ "falhas": [],
+ "playwright": "1.56.0"
+}
