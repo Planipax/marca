@@ -1,0 +1,17 @@
+{
+ "tipo": "reel",
+ "sha256": "9b4673526f2f8a7bfdf5bd3838b71fdd500717713e67f57700fffc4eb920d9f2",
+ "ficheiros": [],
+ "duracao": null,
+ "falhas": [
+  "reel.py saiu com o codigo 3",
+  "motivo: ROTEIRO RECUSADO: cena 2: campo desconhecido num objeto: «colunas» | Nada foi gerado.",
+  "nao foi gerado: reel.mp4",
+  "nao foi gerado: capa.png",
+  "nao foi gerado: folha.png"
+ ],
+ "motor_sha256": "beb57c7248d9fd54c43da481728a72b6479c9b0f31fb9c968d508da0e9892077",
+ "voz": "elevenlabs",
+ "playwright": "1.56.0",
+ "piper": "1.8.0"
+}
