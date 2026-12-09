@@ -1,0 +1,211 @@
+{
+ "titulo": "Investir em dezembro: o equipamento entra nas contas aos poucos · v4",
+ "capa": {
+  "etiqueta": "Investir em dezembro",
+  "titulo": [
+   "Comprou em dezembro?",
+   "*Não entra tudo*",
+   "nas contas do ano."
+  ],
+  "figs": [
+   {
+    "tipo": "icone",
+    "ico": "ferramenta",
+    "w": 190,
+    "x": 50,
+    "y": 450
+   },
+   {
+    "tipo": "anel",
+    "pct": 25,
+    "txt": "",
+    "rotulo": "A parte deste ano",
+    "w": 180,
+    "x": 300,
+    "y": 450
+   }
+  ]
+ },
+ "cta": "Faça já o seu diagnóstico<br>gratuito em 3 minutos<br>em planipax.pt",
+ "cenas": [
+  {
+   "texto": "Um equipamento comprado em dezembro *não conta todo como gasto deste ano.*",
+   "tam": 30,
+   "figs": [
+    {
+     "tipo": "icone",
+     "ico": "ferramenta",
+     "rotulo": "Equipamento novo",
+     "w": 200,
+     "x": 170,
+     "y": 340,
+     "anim": "pop",
+     "t": -0.2
+    }
+   ]
+  },
+  {
+   "texto": "O valor entra nas contas *aos poucos, ao longo de vários anos.*",
+   "figs": [
+    {
+     "tipo": "barras",
+     "titulo": "O gasto de cada ano",
+     "barras": [
+      [
+       "2026",
+       0,
+       0.45,
+       "d"
+      ],
+      [
+       "2027",
+       0,
+       0.45,
+       "d"
+      ],
+      [
+       "2028",
+       0,
+       0.45,
+       "d"
+      ],
+      [
+       "2029",
+       0,
+       0.45,
+       "d"
+      ]
+     ],
+     "passo": 0.45,
+     "w": 360,
+     "h": 200,
+     "x": 90,
+     "y": 330,
+     "anim": "sobe",
+     "t": 0
+    }
+   ]
+  },
+  {
+   "texto": "Em cada ano, conta *só a parte desse ano.*",
+   "figs": [
+    {
+     "tipo": "anel",
+     "pct": 25,
+     "txt": "",
+     "rotulo": "A parte deste ano",
+     "w": 230,
+     "x": 155,
+     "y": 340,
+     "anim": "pop",
+     "t": 0
+    }
+   ]
+  },
+  {
+   "texto": "E só conta a partir do momento *em que começa a funcionar.*",
+   "tam": 30,
+   "figs": [
+    {
+     "tipo": "icone",
+     "ico": "energia",
+     "rotulo": "A funcionar",
+     "w": 200,
+     "x": 170,
+     "y": 340,
+     "anim": "pop",
+     "t": 0
+    }
+   ]
+  },
+  {
+   "texto": "Comprado em dezembro e instalado em janeiro, *conta só no ano seguinte.*",
+   "tam": 30,
+   "figs": [
+    {
+     "tipo": "icones",
+     "itens": [
+      [
+       "ferramenta",
+       "Comprado em dezembro"
+      ],
+      [
+       "energia",
+       "A funcionar em janeiro"
+      ]
+     ],
+     "colunas": 2,
+     "marca": false,
+     "passo": 1.2,
+     "w": 400,
+     "x": 70,
+     "y": 360,
+     "anim": "pop",
+     "t": 0
+    }
+   ]
+  },
+  {
+   "texto": "Há uma exceção: bens até *1.000 euros por unidade.*",
+   "voz": "Há uma exceção: bens até mil euros por unidade.",
+   "figs": [
+    {
+     "tipo": "etiqueta",
+     "rotulo": "Por unidade",
+     "de": "Até 1.000 €",
+     "tam": 0.105,
+     "w": 350,
+     "x": 95,
+     "y": 420,
+     "anim": "pop",
+     "t": 0.1
+    }
+   ]
+  },
+  {
+   "texto": "Esses podem contar *por inteiro no próprio ano.*",
+   "figs": [
+    {
+     "tipo": "anel",
+     "pct": 100,
+     "txt": "100%",
+     "rotulo": "No próprio ano",
+     "w": 230,
+     "x": 155,
+     "y": 340,
+     "anim": "pop",
+     "t": 0
+    }
+   ]
+  },
+  {
+   "texto": "Planeie a compra com tempo. *Na Planipax, ajudamos a decidir.*",
+   "tam": 30,
+   "figs": [
+    {
+     "tipo": "passos",
+     "itens": [
+      [
+       "calculadora",
+       "O valor da compra"
+      ],
+      [
+       "relogio",
+       "Quando começa a funcionar"
+      ],
+      [
+       "alvo",
+       "O efeito nas contas"
+      ]
+     ],
+     "passo": 0.6,
+     "w": 340,
+     "x": 100,
+     "y": 330,
+     "anim": "sobe",
+     "t": 0
+    }
+   ]
+  }
+ ]
+}
