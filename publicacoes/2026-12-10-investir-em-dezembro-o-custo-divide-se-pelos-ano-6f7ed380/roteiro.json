@@ -1,0 +1,209 @@
+{
+ "titulo": "Investir em dezembro: o custo divide-se pelos anos de uso · v5",
+ "capa": {
+  "etiqueta": "Investir em dezembro",
+  "titulo": [
+   "Comprou em dezembro?",
+   "Este ano",
+   "*conta só um mês.*"
+  ],
+  "figs": [
+   {
+    "tipo": "icone",
+    "ico": "ferramenta",
+    "w": 190,
+    "x": 50,
+    "y": 470
+   },
+   {
+    "tipo": "anel",
+    "pct": 8,
+    "txt": "1 mês",
+    "w": 180,
+    "x": 300,
+    "y": 470
+   }
+  ]
+ },
+ "cta": "Faça já o seu diagnóstico<br>gratuito em 3 minutos<br>em planipax.pt",
+ "cenas": [
+  {
+   "texto": "O custo de um equipamento *divide-se pelos anos em que é usado.*",
+   "tam": 30,
+   "figs": [
+    {
+     "tipo": "barras",
+     "titulo": "O custo, ano a ano",
+     "barras": [
+      [
+       "1.º ano",
+       0,
+       0.45,
+       "d"
+      ],
+      [
+       "2.º ano",
+       0,
+       0.45,
+       "d"
+      ],
+      [
+       "3.º ano",
+       0,
+       0.45,
+       "d"
+      ],
+      [
+       "4.º ano",
+       0,
+       0.45,
+       "d"
+      ]
+     ],
+     "passo": 0.35,
+     "w": 380,
+     "h": 210,
+     "x": 80,
+     "y": 320,
+     "anim": "sobe",
+     "t": -0.2
+    }
+   ]
+  },
+  {
+   "texto": "Comprado em dezembro, *este ano conta só um mês.*",
+   "figs": [
+    {
+     "tipo": "anel",
+     "pct": 8,
+     "txt": "1 mês",
+     "rotulo": "Dezembro",
+     "w": 240,
+     "x": 150,
+     "y": 330,
+     "anim": "pop",
+     "t": 0
+    }
+   ]
+  },
+  {
+   "texto": "O resto do custo *fica para os anos seguintes.*",
+   "figs": [
+    {
+     "tipo": "barras",
+     "titulo": "O custo, ano a ano",
+     "barras": [
+      [
+       "2026",
+       0,
+       0.05,
+       "c"
+      ],
+      [
+       "2027",
+       0,
+       0.5,
+       "d"
+      ],
+      [
+       "2028",
+       0,
+       0.5,
+       "d"
+      ],
+      [
+       "2029",
+       0,
+       0.5,
+       "d"
+      ]
+     ],
+     "passo": 0.3,
+     "w": 380,
+     "h": 210,
+     "x": 80,
+     "y": 320,
+     "anim": "sobe",
+     "t": 0
+    }
+   ]
+  },
+  {
+   "texto": "Há uma exceção: bens até *1.000 euros.*",
+   "voz": "Há uma exceção: bens até mil euros.",
+   "figs": [
+    {
+     "tipo": "etiqueta",
+     "rotulo": "Por unidade",
+     "de": "Até 1.000 €",
+     "tam": 0.105,
+     "w": 350,
+     "x": 95,
+     "y": 420,
+     "anim": "pop",
+     "t": 0.1
+    }
+   ]
+  },
+  {
+   "texto": "Esses contam *por inteiro logo no ano da compra.*",
+   "figs": [
+    {
+     "tipo": "anel",
+     "pct": 100,
+     "txt": "100%",
+     "rotulo": "No ano da compra",
+     "w": 240,
+     "x": 150,
+     "y": 330,
+     "anim": "pop",
+     "t": 0
+    }
+   ]
+  },
+  {
+   "texto": "Antes de investir no fim do ano, *faça as contas com tempo.*",
+   "tam": 30,
+   "figs": [
+    {
+     "tipo": "icone",
+     "ico": "calculadora",
+     "rotulo": "Fazer as contas",
+     "w": 200,
+     "x": 170,
+     "y": 340,
+     "anim": "pop",
+     "t": 0
+    }
+   ]
+  },
+  {
+   "texto": "Na Planipax, *ajudamos a planear o investimento.*",
+   "figs": [
+    {
+     "tipo": "passos",
+     "itens": [
+      [
+       "calculadora",
+       "O valor da compra"
+      ],
+      [
+       "relogio",
+       "Os anos de uso"
+      ],
+      [
+       "alvo",
+       "O efeito nas contas"
+      ]
+     ],
+     "passo": 0.5,
+     "w": 340,
+     "x": 100,
+     "y": 330,
+     "anim": "sobe",
+     "t": 0
+    }
+   ]
+  }
+ ]
+}
