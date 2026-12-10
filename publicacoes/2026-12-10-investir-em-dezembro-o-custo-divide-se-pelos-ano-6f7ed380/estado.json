@@ -1,0 +1,17 @@
+{
+ "tipo": "reel",
+ "sha256": "6f7ed3805f310559985c2ecde474b12d27a2b32b0a0742ccca16815383b5b67a",
+ "ficheiros": [],
+ "duracao": null,
+ "falhas": [
+  "reel.py saiu com o codigo 1",
+  "motivo: ERRO ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your API key (GitHub Planipax Reels) quota of 10000. You have 15 credits remaining, while 18 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"1282039731912d0629a4d4ad4fc5a27e\"}} | aviso: leitura inteira falhou (ElevenLabs 401: {\"detail\":{\"type\":\"invalid_request\",\"code\":\"quota_exceeded\",\"message\":\"This request exceeds your API key (GitHub Planipax Reels) quota of 10000. You have 59 credits remaining, while 139 credits are required for this request.\",\"status\":\"quota_exceeded\",\"request_id\":\"39b6f8e65859c55de3ea643616d3f3c4\"}); a pedir cena a cena",
+  "nao foi gerado: reel.mp4",
+  "nao foi gerado: capa.png",
+  "nao foi gerado: folha.png"
+ ],
+ "motor_sha256": "add8edf7a1e3e09d0b5825c580c9f9662bd73ee635e093bd03f4fbb80ab74cc9",
+ "voz": "elevenlabs",
+ "playwright": "1.56.0",
+ "piper": "1.8.0"
+}
