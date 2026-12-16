@@ -1,0 +1,161 @@
+{
+ "titulo": "Quanto custa um salário mínimo à empresa · refeito 16/12",
+ "capa": {
+  "etiqueta": "Contratar em 2027",
+  "titulo": [
+   "Um salário mínimo",
+   "custa *quanto*",
+   "*à empresa?*"
+  ],
+  "figs": [
+   {
+    "tipo": "icone",
+    "ico": "equipa",
+    "w": 300,
+    "x": 120,
+    "y": 480,
+    "z": 2
+   }
+  ]
+ },
+ "cta": "Faça já o seu diagnóstico<br>gratuito em 3 minutos<br>em planipax.pt",
+ "cenas": [
+  {
+   "texto": "Um salário mínimo custa à empresa *bem mais do que diz o recibo.*",
+   "figs": [
+    {
+     "tipo": "balanca",
+     "rotulos": [
+      "Recibo",
+      "Custo real"
+     ],
+     "de": 0,
+     "para": -14,
+     "w": 380,
+     "x": 80,
+     "y": 360,
+     "anim": "pop",
+     "t": -0.2
+    }
+   ]
+  },
+  {
+   "texto": "Em 2027, o salário mínimo deverá subir para *970 euros.*",
+   "voz": "Em dois mil e vinte e sete, o salário mínimo deverá subir para novecentos e setenta euros.",
+   "figs": [
+    {
+     "tipo": "etiqueta",
+     "rotulo": "Salário mínimo",
+     "de": "920 €",
+     "para": "970 €",
+     "troca": 1.6,
+     "tam": 0.14,
+     "w": 400,
+     "x": 70,
+     "y": 400,
+     "anim": "pop",
+     "t": 0
+    }
+   ]
+  },
+  {
+   "texto": "No ano, não são doze ordenados. *São catorze,* com os subsídios de férias e de Natal.",
+   "tam": 28,
+   "figs": [
+    {
+     "tipo": "contador",
+     "de": 12,
+     "para": 14,
+     "tam": 170,
+     "rotulo": "ordenados pagos no ano",
+     "w": 340,
+     "x": 100,
+     "y": 350,
+     "anim": "pop",
+     "t": 0.2
+    }
+   ]
+  },
+  {
+   "texto": "Sobre cada um, a empresa paga *a sua parte à Segurança Social.*",
+   "figs": [
+    {
+     "tipo": "anel",
+     "pct": 23.75,
+     "txt": "23,75%",
+     "rotulo": "Segurança Social da empresa",
+     "w": 280,
+     "x": 130,
+     "y": 330,
+     "anim": "pop",
+     "t": 0
+    }
+   ]
+  },
+  {
+   "texto": "Tudo somado, cada mês custa à empresa *cerca de 1.400 euros.*",
+   "voz": "Tudo somado, cada mês custa à empresa cerca de mil e quatrocentos euros.",
+   "figs": [
+    {
+     "tipo": "etiqueta",
+     "rotulo": "Custo por mês",
+     "de": "970 €",
+     "para": "1.400 €",
+     "troca": 1.8,
+     "tam": 0.14,
+     "w": 400,
+     "x": 70,
+     "y": 400,
+     "anim": "pop",
+     "t": 0
+    }
+   ]
+  },
+  {
+   "texto": "E ainda falta o *seguro de acidentes de trabalho,* que é obrigatório.",
+   "figs": [
+    {
+     "tipo": "icone",
+     "ico": "escudo",
+     "rotulo": "Seguro de acidentes de trabalho",
+     "w": 230,
+     "x": 155,
+     "y": 330,
+     "anim": "pop",
+     "t": 0
+    }
+   ]
+  },
+  {
+   "texto": "Antes de contratar, conte com *o custo real.*",
+   "figs": [
+    {
+     "tipo": "icone",
+     "ico": "calculadora",
+     "rotulo": "O custo real, antes de contratar",
+     "w": 230,
+     "x": 155,
+     "y": 330,
+     "anim": "pop",
+     "t": 0
+    }
+   ]
+  },
+  {
+   "texto": "Na Planipax, ajudamos a fazer *esta conta antes de contratar.*",
+   "figs": [
+    {
+     "tipo": "icone",
+     "ico": "equipa",
+     "rotulo": "Contratar com os números à vista",
+     "w": 230,
+     "x": 155,
+     "y": 330,
+     "anim": "pop",
+     "t": 0
+    }
+   ]
+  }
+ ],
+ "ritmo": 1.15
+}
