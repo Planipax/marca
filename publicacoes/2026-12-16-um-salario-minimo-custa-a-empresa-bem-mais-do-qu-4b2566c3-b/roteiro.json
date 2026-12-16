@@ -1,0 +1,201 @@
+{
+ "titulo": "Quanto custa um salário mínimo à empresa · v20 16/12",
+ "capa": {
+  "etiqueta": "Contratar em 2027",
+  "titulo": [
+   "Um salário mínimo",
+   "custa *quanto*",
+   "*à empresa?*"
+  ],
+  "figs": [
+   {
+    "tipo": "icone",
+    "ico": "equipa",
+    "w": 300,
+    "x": 120,
+    "y": 480,
+    "z": 2
+   }
+  ]
+ },
+ "cta": "Faça já o seu diagnóstico<br>gratuito em 3 minutos<br>em planipax.pt",
+ "cenas": [
+  {
+   "texto": "Um salário mínimo custa à empresa *bem mais do que diz o recibo.*",
+   "figs": [
+    {
+     "tipo": "balanca",
+     "rotulos": [
+      "Recibo",
+      "Custo real"
+     ],
+     "de": 0,
+     "para": -14,
+     "w": 380,
+     "x": 80,
+     "y": 360,
+     "anim": "pop",
+     "t": -0.2
+    }
+   ]
+  },
+  {
+   "texto": "Para 2027, está previsto um salário mínimo de *970 euros.*",
+   "voz": "Para dois mil e vinte e sete, está previsto um salário mínimo de novecentos e setenta euros.",
+   "figs": [
+    {
+     "tipo": "contador",
+     "de": 920,
+     "para": 970,
+     "suf": " €",
+     "tam": 130,
+     "troca": 1.8,
+     "passo": 1.6,
+     "rotulo": "Salário mínimo · 2026 → 2027 (previsto)",
+     "w": 420,
+     "x": 60,
+     "y": 400,
+     "anim": "pop",
+     "t": 0
+    },
+    {
+     "tipo": "seta",
+     "dir": "cima",
+     "w": 70,
+     "x": 235,
+     "y": 300,
+     "anim": "pop",
+     "t": 1.8
+    }
+   ]
+  },
+  {
+   "texto": "Além dos 970 euros, a empresa paga mais 23,75% à Segurança Social: *cerca de 1.200 euros por mês.*",
+   "voz": "Além dos novecentos e setenta euros, a empresa paga mais vinte e três vírgula setenta e cinco por cento à Segurança Social: cerca de mil e duzentos euros por mês.",
+   "figs": [
+    {
+     "tipo": "barras",
+     "titulo": "Por mês",
+     "barras": [
+      [
+       "Salário 970 €",
+       0.62,
+       0.62,
+       "c"
+      ],
+      [
+       "Custo para a empresa ≈ 1.200 €",
+       0.62,
+       0.77,
+       "d"
+      ]
+     ],
+     "passo": 0.3,
+     "w": 400,
+     "h": 230,
+     "x": 70,
+     "y": 360,
+     "anim": "sobe",
+     "t": 0
+    }
+   ],
+   "tam": 28
+  },
+  {
+   "texto": "Dos 970 euros, o trabalhador desconta 11%. Quem entrega esse desconto é a empresa, junto com a sua parte: *34,75%.*",
+   "voz": "Dos novecentos e setenta euros, o trabalhador desconta onze por cento. Quem entrega esse desconto é a empresa, junto com a sua parte: trinta e quatro vírgula setenta e cinco por cento.",
+   "figs": [
+    {
+     "tipo": "passos",
+     "itens": [
+      [
+       "equipa",
+       "Desconto do trabalhador: 11% (sai dos 970 €)"
+      ],
+      [
+       "loja",
+       "Parte da empresa: 23,75%"
+      ],
+      [
+       "euro",
+       "A empresa entrega as duas: 34,75%"
+      ]
+     ],
+     "passo": 1.4,
+     "w": 400,
+     "x": 70,
+     "y": 360,
+     "anim": "sobe",
+     "t": 0
+    }
+   ],
+   "tam": 28
+  },
+  {
+   "texto": "Com os subsídios de férias e de Natal, são catorze salários. No ano, a empresa paga *cerca de 16.800 euros.*",
+   "voz": "Com os subsídios de férias e de Natal, são catorze salários. No ano, a empresa paga cerca de dezasseis mil e oitocentos euros.",
+   "figs": [
+    {
+     "tipo": "contador",
+     "de": 12,
+     "para": 14,
+     "tam": 110,
+     "troca": 1.4,
+     "passo": 1.2,
+     "rotulo": "salários no ano: 12 meses + férias + Natal",
+     "w": 420,
+     "x": 60,
+     "y": 330,
+     "anim": "pop",
+     "t": 0
+    },
+    {
+     "tipo": "contador",
+     "de": 0,
+     "para": 16800,
+     "suf": " €",
+     "pre": "≈ ",
+     "tam": 64,
+     "rotulo": "custo do ano para a empresa",
+     "w": 380,
+     "x": 80,
+     "y": 560,
+     "anim": "pop",
+     "t": 3.6
+    }
+   ],
+   "tam": 28
+  },
+  {
+   "texto": "Se houver IRS retido, também é a empresa que o entrega, *às Finanças.*",
+   "figs": [
+    {
+     "tipo": "icone",
+     "ico": "documento",
+     "rotulo": "IRS retido: entregue às Finanças",
+     "w": 230,
+     "x": 155,
+     "y": 330,
+     "anim": "pop",
+     "t": 0
+    }
+   ]
+  },
+  {
+   "texto": "Na Planipax, fazemos *estas contas consigo* antes de contratar.",
+   "figs": [
+    {
+     "tipo": "icone",
+     "ico": "calculadora",
+     "rotulo": "Contas feitas antes de contratar",
+     "w": 230,
+     "x": 155,
+     "y": 330,
+     "anim": "pop",
+     "t": 0
+    }
+   ]
+  }
+ ],
+ "ritmo": 1.25
+}
