@@ -1,0 +1,187 @@
+{
+ "titulo": "Contagem do inventário a 31 de dezembro · v9 23/12",
+ "capa": {
+  "etiqueta": "Fecho do ano",
+  "titulo": [
+   "*31 de dezembro*",
+   "é dia de contar",
+   "o *stock*"
+  ],
+  "figs": [
+   {
+    "tipo": "cal",
+    "seq": [
+     [
+      "DEZEMBRO",
+      "31",
+      "2026"
+     ]
+    ],
+    "x": 150,
+    "y": 520,
+    "esc": 2.0,
+    "z": 2
+   }
+  ]
+ },
+ "cta": "Faça já o seu diagnóstico<br>gratuito em 3 minutos<br>em planipax.pt",
+ "cenas": [
+  {
+   "texto": "*31 de dezembro* é dia de *contar o stock* da empresa.",
+   "voz": "Trinta e um de dezembro é dia de contar o stock da empresa.",
+   "figs": [
+    {
+     "tipo": "cal",
+     "seq": [
+      [
+       "DEZEMBRO",
+       "31",
+       "2026"
+      ]
+     ],
+     "x": 150,
+     "y": 400,
+     "esc": 1.6,
+     "anim": "pop",
+     "t": -0.2,
+     "id": "cal"
+    }
+   ]
+  },
+  {
+   "texto": "O que fica em stock no fim do ano *entra no cálculo do lucro*. Por isso, vale a pena *contar com cuidado*.",
+   "figs": [
+    {
+     "tipo": "passos",
+     "itens": [
+      [
+       "caixa",
+       "Stock a 31 de dezembro"
+      ],
+      [
+       "tendencia",
+       "Cálculo do lucro do ano"
+      ]
+     ],
+     "passo": 1.0,
+     "w": 380,
+     "x": 80,
+     "y": 380,
+     "anim": "sobe",
+     "t": 0
+    }
+   ]
+  },
+  {
+   "texto": "Contam-se as mercadorias *para vender* e as matérias-primas *para produzir*.",
+   "figs": [
+    {
+     "tipo": "icone",
+     "ico": "carrinho",
+     "rotulo": "Para vender",
+     "w": 160,
+     "x": 86,
+     "y": 380,
+     "anim": "pop",
+     "t": 0
+    },
+    {
+     "tipo": "icone",
+     "ico": "fabrica",
+     "rotulo": "Para produzir",
+     "w": 160,
+     "x": 294,
+     "y": 380,
+     "anim": "pop",
+     "t": 1.1
+    }
+   ]
+  },
+  {
+   "texto": "Numa lista, registe a quantidade de cada artigo e o seu *preço de compra ou de produção*.",
+   "figs": [
+    {
+     "tipo": "documento",
+     "cab": "Contagem do stock",
+     "titulo": "31 de dezembro",
+     "linhas": [
+      [
+       "Artigo A · 120 un.",
+       "2,50 €/un."
+      ],
+      [
+       "Artigo B · 35 kg",
+       "4,00 €/kg"
+      ],
+      [
+       "Artigo C · 8 caixas",
+       "12,00 €/cx."
+      ]
+     ],
+     "id": "lista",
+     "esc": 1.4,
+     "x": 145,
+     "y": 400,
+     "rot": -2,
+     "anim": "sobe",
+     "t": 0
+    }
+   ]
+  },
+  {
+   "texto": "No início de janeiro, *entregue essa lista* ao seu contabilista.",
+   "figs": [
+    {
+     "tipo": "documento",
+     "cab": "Contagem do stock",
+     "titulo": "31 de dezembro",
+     "linhas": [
+      [
+       "Artigo A · 120 un.",
+       "2,50 €/un."
+      ],
+      [
+       "Artigo B · 35 kg",
+       "4,00 €/kg"
+      ],
+      [
+       "Artigo C · 8 caixas",
+       "12,00 €/cx."
+      ]
+     ],
+     "id": "lista",
+     "esc": 1.1,
+     "x": 145,
+     "y": 340,
+     "rot": 0,
+     "dur": 0.01
+    },
+    {
+     "tipo": "pasta",
+     "txt": "Contabilista",
+     "x": 155,
+     "y": 510,
+     "anim": "sobe",
+     "t": 0,
+     "z": 6
+    }
+   ]
+  },
+  {
+   "texto": "Na Planipax, ajudamos a fechar o ano com *as contas em ordem*.",
+   "figs": [
+    {
+     "tipo": "icone",
+     "ico": "calculadora",
+     "rotulo": "Contas do ano em ordem",
+     "w": 230,
+     "x": 155,
+     "y": 360,
+     "anim": "pop",
+     "t": 0
+    }
+   ]
+  }
+ ],
+ "ritmo": 1.2
+}
