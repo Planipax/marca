@@ -1,0 +1,194 @@
+{
+ "titulo": "Contagem do inventário a 31 de dezembro · v4 23/12",
+ "capa": {
+  "etiqueta": "Fecho do ano",
+  "titulo": [
+   "*31 de dezembro*",
+   "é dia de contar",
+   "o *stock*"
+  ],
+  "figs": [
+   {
+    "tipo": "cal",
+    "seq": [
+     [
+      "DEZEMBRO",
+      "31",
+      "2026"
+     ]
+    ],
+    "x": 150,
+    "y": 520,
+    "esc": 2.0,
+    "z": 2
+   }
+  ]
+ },
+ "cta": "Faça já o seu diagnóstico<br>gratuito em 3 minutos<br>em planipax.pt",
+ "cenas": [
+  {
+   "texto": "A *31 de dezembro*, conte o *stock* da sua empresa.",
+   "voz": "A trinta e um de dezembro, conte o stock da sua empresa.",
+   "figs": [
+    {
+     "tipo": "cal",
+     "seq": [
+      [
+       "DEZEMBRO",
+       "31",
+       "2026"
+      ]
+     ],
+     "x": 150,
+     "y": 400,
+     "esc": 1.6,
+     "anim": "pop",
+     "t": -0.2,
+     "id": "cal"
+    }
+   ]
+  },
+  {
+   "texto": "Conte o que tem *para vender* e o que usa *para produzir*.",
+   "figs": [
+    {
+     "tipo": "icone",
+     "ico": "carrinho",
+     "rotulo": "Para vender",
+     "w": 160,
+     "x": 86,
+     "y": 380,
+     "anim": "pop",
+     "t": 0
+    },
+    {
+     "tipo": "icone",
+     "ico": "fabrica",
+     "rotulo": "Para produzir",
+     "w": 160,
+     "x": 294,
+     "y": 380,
+     "anim": "pop",
+     "t": 1.1
+    }
+   ]
+  },
+  {
+   "texto": "Conte tudo o que é da empresa, *esteja onde estiver*.",
+   "figs": [
+    {
+     "tipo": "icones",
+     "itens": [
+      [
+       "caixa",
+       "Armazém"
+      ],
+      [
+       "loja",
+       "Montra"
+      ],
+      [
+       "carro",
+       "Viaturas"
+      ]
+     ],
+     "marca": false,
+     "passo": 0.6,
+     "w": 420,
+     "x": 60,
+     "y": 390,
+     "anim": "sobe",
+     "t": 0
+    }
+   ]
+  },
+  {
+   "texto": "O que está estragado ou fora de prazo, *conte à parte*.",
+   "figs": [
+    {
+     "tipo": "icone",
+     "ico": "caixa",
+     "rotulo": "Estragado",
+     "w": 160,
+     "x": 86,
+     "y": 380,
+     "anim": "pop",
+     "t": 0
+    },
+    {
+     "tipo": "icone",
+     "ico": "relogio",
+     "rotulo": "Fora de prazo",
+     "w": 160,
+     "x": 294,
+     "y": 380,
+     "anim": "pop",
+     "t": 0.9
+    }
+   ]
+  },
+  {
+   "texto": "Registe a *quantidade de cada artigo*, numa lista.",
+   "figs": [
+    {
+     "tipo": "contador",
+     "de": 0,
+     "para": 120,
+     "tam": 130,
+     "rotulo": "Artigo A: unidades contadas",
+     "w": 420,
+     "x": 60,
+     "y": 400,
+     "anim": "pop",
+     "t": 0
+    }
+   ]
+  },
+  {
+   "texto": "No início de janeiro, *entregue a lista* ao seu contabilista.",
+   "figs": [
+    {
+     "tipo": "icone",
+     "ico": "documento",
+     "rotulo": "Lista da contagem",
+     "w": 230,
+     "x": 155,
+     "y": 360,
+     "anim": "pop",
+     "t": 0
+    }
+   ]
+  },
+  {
+   "texto": "Com ela, o inventário do ano é *comunicado às Finanças*.",
+   "figs": [
+    {
+     "tipo": "edificio",
+     "rotulo": "Finanças",
+     "x": 195,
+     "y": 430,
+     "esc": 2.2,
+     "anim": "pop",
+     "t": 0,
+     "id": "fin"
+    }
+   ]
+  },
+  {
+   "texto": "Na Planipax, *preparamos a contagem* consigo.",
+   "figs": [
+    {
+     "tipo": "icone",
+     "ico": "aperto",
+     "rotulo": "Contagem preparada consigo",
+     "w": 230,
+     "x": 155,
+     "y": 360,
+     "anim": "pop",
+     "t": 0
+    }
+   ]
+  }
+ ],
+ "ritmo": 1.2
+}
