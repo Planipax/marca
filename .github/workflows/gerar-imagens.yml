@@ -110,6 +110,7 @@ jobs:
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID }}
+          ELEVENLABS_MODEL: ${{ vars.ELEVENLABS_MODEL }}
         run: |
           cat > /tmp/gerar_reels.py <<'PY'
           import hashlib, json, os, pathlib, shutil, subprocess, sys, tempfile, zipfile
