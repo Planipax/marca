@@ -1,0 +1,126 @@
+{
+ "titulo": "A IA ajuda, mas não decide por si · v3 30/12",
+ "capa": {
+  "etiqueta": "Inteligência artificial",
+  "titulo": [
+   "A IA *ajuda*,",
+   "mas *não decide*",
+   "por si"
+  ],
+  "figs": [
+   {
+    "tipo": "icone",
+    "ico": "computador",
+    "w": 240,
+    "x": 150,
+    "y": 470
+   }
+  ]
+ },
+ "cta": "Faça já o seu diagnóstico<br>gratuito em 3 minutos<br>em planipax.pt",
+ "cenas": [
+  {
+   "texto": "A IA ajuda, mas *não decide por si*.",
+   "voz": "A i-á ajuda, mas não decide por si.",
+   "figs": [
+    {
+     "tipo": "icone",
+     "ico": "computador",
+     "rotulo": "Ajuda, não decide",
+     "w": 240,
+     "x": 150,
+     "y": 370,
+     "anim": "pop",
+     "t": -0.2
+    }
+   ]
+  },
+  {
+   "texto": "Já poupa tempo nos *rascunhos de e-mails* e a *resumir documentos*.",
+   "figs": [
+    {
+     "tipo": "icones",
+     "itens": [
+      [
+       "documento",
+       "Rascunhos<br>de e-mails"
+      ],
+      [
+       "relogio",
+       "Documentos<br>resumidos"
+      ]
+     ],
+     "marca": false,
+     "passo": 0.9,
+     "w": 360,
+     "x": 90,
+     "y": 380,
+     "t": 0,
+     "colunas": 2
+    }
+   ]
+  },
+  {
+   "texto": "Também ajuda a *organizar as faturas* digitalizadas.",
+   "figs": [
+    {
+     "tipo": "pasta",
+     "txt": "Faturas",
+     "x": 140,
+     "y": 410,
+     "esc": 1.7,
+     "anim": "sobe",
+     "t": 0
+    }
+   ]
+  },
+  {
+   "texto": "Uma resposta sobre impostos *pode estar errada ou desatualizada*. Confirme antes de decidir.",
+   "figs": [
+    {
+     "tipo": "icone",
+     "ico": "lupa",
+     "rotulo": "Confirmar sempre",
+     "w": 230,
+     "x": 155,
+     "y": 380,
+     "anim": "pop",
+     "t": 0
+    }
+   ]
+  },
+  {
+   "texto": "Nalgumas ferramentas, o que escreve pode servir para treinar a IA. Deixe de fora os *dados dos clientes*.",
+   "voz": "Nalgumas ferramentas, o que escreve pode servir para treinar a i-á. Deixe de fora os dados dos clientes.",
+   "figs": [
+    {
+     "tipo": "icone",
+     "ico": "escudo",
+     "rotulo": "Dados dos clientes",
+     "w": 230,
+     "x": 155,
+     "y": 380,
+     "anim": "pop",
+     "t": 0
+    }
+   ]
+  },
+  {
+   "texto": "Na Planipax, a IA ajuda no repetitivo e *as contas são revistas por pessoas*.",
+   "voz": "Na Planipax, a i-á ajuda no repetitivo e as contas são revistas por pessoas.",
+   "figs": [
+    {
+     "tipo": "icone",
+     "ico": "equipa",
+     "rotulo": "Revisto pela equipa",
+     "w": 230,
+     "x": 155,
+     "y": 380,
+     "anim": "pop",
+     "t": 0
+    }
+   ]
+  }
+ ],
+ "ritmo": 1.2
+}
