@@ -8,6 +8,10 @@ name: Gerar imagens e videos das publicacoes
 # O agente planipax-carrossel espera pelo estado.json, confere tudo contra o
 # que o Ricardo aprovou e agenda no Metricool.
 #
+# Quando grava publicacoes/_motor/<nome>.json, atualiza o motor: aplica as
+# trocas de texto ao pacote, experimenta-o e so depois o substitui. Se algo
+# falhar, o pacote fica como estava (ver <nome>.estado.json).
+#
 # As versoes (playwright, piper-tts, numpy, onnxruntime) TEM de ser as do
 # ambiente do agente: outra versao do Chromium parte as linhas noutros sitios
 # (visto a 22/10/2026). O Chromium arranca com --font-render-hinting=none,
@@ -19,6 +23,7 @@ on:
     paths:
       - 'publicacoes/**/carrossel.html'
       - 'publicacoes/**/roteiro.json'
+      - 'publicacoes/_motor/*.json'
   workflow_dispatch:
 
 permissions:
@@ -44,6 +49,98 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           pip install playwright==1.56.0 piper-tts==1.8.0 numpy==2.5.3 onnxruntime==1.29.0 onnx==1.23.2 pillow==12.3.0
           python -m playwright install --with-deps chromium
+
+      - name: Atualizar o motor
+        run: |
+          cat > /tmp/atualizar_motor.py <<'PY'
+          import hashlib, json, os, pathlib, shutil, subprocess, sys, tempfile, zipfile
+
+          PACOTE = pathlib.Path('.github/planipax-carrossel.zip')
+          FILA = pathlib.Path('publicacoes/_motor')
+
+
+          def sha(b):
+              return hashlib.sha256(b).hexdigest()
+
+
+          def destino(raiz, rel):
+              p = (raiz / rel).resolve()
+              if not p.is_relative_to(raiz.resolve()) or p == raiz.resolve():
+                  raise ValueError(f'caminho fora do pacote: {rel}')
+              return p
+
+
+          def aplicar(raiz, at):
+              # Tudo ou nada: qualquer erro deixa o pacote como estava.
+              if not at.get('ficheiros'):
+                  raise ValueError('atualizacao sem ficheiros')
+              for f in at['ficheiros']:
+                  p = destino(raiz, f['caminho'])
+                  if 'conteudo' in f:
+                      if p.exists():
+                          raise ValueError(f"{f['caminho']}: ja existe; usa trocas")
+                      txt = f['conteudo']
+                  else:
+                      txt = p.read_bytes().decode('utf-8')
+                      for k, t in enumerate(f['trocas'], 1):
+                          n = txt.count(t['de'])
+                          if n != 1:
+                              raise ValueError(f"{f['caminho']}: troca {k} encontrada {n} vezes (tem de ser 1)")
+                          txt = txt.replace(t['de'], t['para'])
+                  dados = txt.encode('utf-8')
+                  if sha(dados) != f['sha256']:
+                      raise ValueError(f"{f['caminho']}: o resultado nao e o esperado (sha256)")
+                  p.parent.mkdir(parents=True, exist_ok=True)
+                  p.write_bytes(dados)
+
+
+          def experimentar(raiz):
+              # O motor tem de compilar e de desenhar a capa de um exemplo.
+              for py in raiz.glob('**/*.py'):
+                  compile(py.read_text(encoding='utf-8'), str(py), 'exec')
+              reel = next(raiz.glob('**/scripts/reel/reel.py'))
+              ex = sorted(raiz.glob('**/exemplos/reel-*.json'))
+              out = pathlib.Path(tempfile.mkdtemp())
+              for e in ex:
+                  o = out / e.stem
+                  r = subprocess.run([sys.executable, str(reel), str(e), str(o), '--so-capa'],
+                                     capture_output=True, text=True, timeout=300)
+                  if r.returncode or not (o / 'capa.png').exists() or (o / 'NAO_ENVIAR.txt').exists():
+                      raise ValueError(f'{e.name}: a experiencia falhou: ' + (r.stderr + r.stdout)[-800:])
+
+
+          def main():
+              for a in sorted(FILA.glob('*.json')):
+                  if a.name.endswith('.estado.json'):
+                      continue
+                  est = a.with_name(a.stem + '.estado.json')
+                  s = sha(a.read_bytes())
+                  if est.exists() and json.loads(est.read_text(encoding='utf-8')).get('sha256') == s:
+                      continue
+                  tmp = pathlib.Path(tempfile.mkdtemp(prefix='motor_'))
+                  falha, antes = None, sha(PACOTE.read_bytes())
+                  try:
+                      with zipfile.ZipFile(PACOTE) as z:
+                          z.extractall(tmp)
+                      aplicar(tmp, json.loads(a.read_text(encoding='utf-8')))
+                      experimentar(tmp)
+                      novo = pathlib.Path(tempfile.mkdtemp()) / 'novo.zip'
+                      with zipfile.ZipFile(novo, 'w', zipfile.ZIP_DEFLATED) as z:
+                          for p in sorted(tmp.rglob('*')):
+                              if p.is_file() and '__pycache__' not in p.parts:
+                                  z.write(p, p.relative_to(tmp).as_posix())
+                      shutil.copy(novo, PACOTE)
+                  except Exception as e:
+                      falha = f'{type(e).__name__}: {e}'[:1500]
+                  est.write_text(json.dumps({'tipo': 'motor', 'sha256': s, 'aplicada': falha is None, 'falha': falha,
+                                             'pacote_antes': antes, 'pacote_depois': sha(PACOTE.read_bytes())},
+                                            ensure_ascii=False, indent=1), encoding='utf-8')
+                  print(a.name, 'aplicada' if falha is None else 'RECUSADA: ' + falha)
+
+
+          main()
+          PY
+          python /tmp/atualizar_motor.py
 
       - name: Gerar os PNG dos carrosseis
         run: |
@@ -180,7 +277,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add publicacoes
+          git add publicacoes .github/planipax-carrossel.zip
           if git diff --cached --quiet; then echo "Nada de novo."; exit 0; fi
           git commit -m "Imagens e videos gerados"
           git pull --rebase
