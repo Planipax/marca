@@ -1,0 +1,8 @@
+{
+ "tipo": "motor",
+ "sha256": "ae819fcfde4c2938db7f5fad742e08d17ec1238d00b4d08bfffced99f519bf9b",
+ "aplicada": true,
+ "falha": null,
+ "pacote_antes": "ac0d23458ee2aef177991aab9975fd03a51bbc12e40256df78fa728e7930ae70",
+ "pacote_depois": "f344109c490a73ada729adc4ffe1cb32927b14eaf0fc815c42471afef3993329"
+}
