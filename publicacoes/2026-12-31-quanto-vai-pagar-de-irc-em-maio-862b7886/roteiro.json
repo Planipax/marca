@@ -1,0 +1,179 @@
+{
+ "titulo": "IRC de maio já se pode estimar · v3 31/12",
+ "capa": {
+  "etiqueta": "Imposto sobre o lucro",
+  "titulo": [
+   "Quanto vai pagar",
+   "de *IRC* em *maio*?"
+  ],
+  "figs": [
+   {
+    "tipo": "cal",
+    "seq": [
+     [
+      "MAIO",
+      "31",
+      "2027"
+     ]
+    ],
+    "x": 150,
+    "y": 520,
+    "esc": 2.0,
+    "z": 2
+   }
+  ]
+ },
+ "cta": "Faça já o seu diagnóstico<br>gratuito em 3 minutos<br>em planipax.pt",
+ "cenas": [
+  {
+   "texto": "O *IRC de maio* já se pode estimar.",
+   "voz": "O I R C de maio já se pode estimar.",
+   "figs": [
+    {
+     "tipo": "cal",
+     "seq": [
+      [
+       "MAIO",
+       "31",
+       "2027"
+      ]
+     ],
+     "x": 150,
+     "y": 400,
+     "esc": 1.6,
+     "anim": "pop",
+     "t": -0.2
+    }
+   ]
+  },
+  {
+   "texto": "É o imposto sobre o *lucro de 2026*.",
+   "voz": "É o imposto sobre o lucro de dois mil e vinte e seis.",
+   "figs": [
+    {
+     "tipo": "dr",
+     "empresa": "A sua empresa, Lda.",
+     "ano": "2026",
+     "linhas": [
+      [
+       "Vendas",
+       "180.000 €"
+      ],
+      [
+       "Gastos",
+       "150.000 €"
+      ]
+     ],
+     "resultado": [
+      "Lucro",
+      "30.000 €"
+     ],
+     "id": "dr",
+     "esc": 1.25,
+     "x": 135,
+     "y": 380,
+     "anim": "sobe",
+     "t": -0.1
+    }
+   ]
+  },
+  {
+   "texto": "E as contas do ano já mostram *quanto vai ser*.",
+   "figs": [
+    {
+     "tipo": "dr",
+     "empresa": "A sua empresa, Lda.",
+     "ano": "2026",
+     "linhas": [
+      [
+       "Vendas",
+       "180.000 €"
+      ],
+      [
+       "Gastos",
+       "150.000 €"
+      ]
+     ],
+     "resultado": [
+      "Lucro",
+      "30.000 €"
+     ],
+     "id": "dr",
+     "esc": 1.25,
+     "x": 135,
+     "y": 380,
+     "dur": 0.01
+    },
+    {
+     "tipo": "carimbo",
+     "txt": "Conta para o IRC",
+     "cor": "dour",
+     "anim": "carimbo",
+     "x": 215,
+     "y": 540,
+     "rot": -6,
+     "z": 10,
+     "t": 0.5
+    }
+   ]
+  },
+  {
+   "texto": "Com uma estimativa, fica a saber *o valor antes de maio*.",
+   "figs": [
+    {
+     "tipo": "contador",
+     "de": 0,
+     "para": 4500,
+     "suf": " €",
+     "rotulo": "IRC estimado · valor ilustrativo",
+     "w": 400,
+     "x": 70,
+     "y": 420,
+     "t": 0.2
+    }
+   ]
+  },
+  {
+   "texto": "E tem tempo para *guardar o dinheiro* sem surpresas.",
+   "figs": [
+    {
+     "tipo": "pilha",
+     "de": 1,
+     "para": 6,
+     "rotulo": "Dinheiro guardado",
+     "w": 260,
+     "x": 140,
+     "y": 380,
+     "t": 0
+    }
+   ]
+  },
+  {
+   "texto": "Na Planipax, fazemos *a estimativa do IRC* da sua empresa. Basta pedir.",
+   "voz": "Na Planipax, fazemos a estimativa do I R C da sua empresa. Basta pedir.",
+   "figs": [
+    {
+     "tipo": "mensagem",
+     "msgs": [
+      [
+       "cliente",
+       "Quanto vou pagar de IRC?"
+      ],
+      [
+       "planipax",
+       "Enviamos-lhe a estimativa."
+      ]
+     ],
+     "w": 300,
+     "passo": 1.4,
+     "x": 120,
+     "y": 410,
+     "t": 0,
+     "id": "chat",
+     "esc": 1.15
+    }
+   ]
+  }
+ ],
+ "ritmo": 1.2
+}
