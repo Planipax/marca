@@ -1,0 +1,142 @@
+{
+ "titulo": "Da fatura à decisão · como trabalhamos · v2 31/12",
+ "capa": {
+  "etiqueta": "Como trabalhamos",
+  "titulo": [
+   "Da *fatura*",
+   "à *decisão*"
+  ],
+  "figs": [
+   {
+    "tipo": "icone",
+    "ico": "tendencia",
+    "w": 240,
+    "x": 150,
+    "y": 470
+   }
+  ]
+ },
+ "cta": "Faça já o seu diagnóstico<br>gratuito em 3 minutos<br>em planipax.pt",
+ "cenas": [
+  {
+   "texto": "Connosco, os números chegam *a tempo de decidir*.",
+   "figs": [
+    {
+     "tipo": "icone",
+     "ico": "relogio",
+     "rotulo": "A tempo de decidir",
+     "w": 240,
+     "x": 150,
+     "y": 370,
+     "anim": "pop",
+     "t": -0.2
+    }
+   ]
+  },
+  {
+   "texto": "As faturas, digitalizadas ou em PDF, *seguem diretamente* para a contabilidade.",
+   "figs": [
+    {
+     "tipo": "passos",
+     "itens": [
+      [
+       "documento",
+       "Digitalizada ou em PDF"
+      ],
+      [
+       "computador",
+       "Direto para a contabilidade"
+      ]
+     ],
+     "passo": 1.2,
+     "w": 380,
+     "x": 80,
+     "y": 390,
+     "anim": "sobe",
+     "t": 0
+    }
+   ]
+  },
+  {
+   "texto": "A inteligência artificial ajuda a *conferir os valores* e a pôr o banco a bater certo.",
+   "figs": [
+    {
+     "tipo": "icones",
+     "itens": [
+      [
+       "lupa",
+       "Valores<br>conferidos"
+      ],
+      [
+       "euro",
+       "Banco<br>certo"
+      ]
+     ],
+     "marca": false,
+     "passo": 1.0,
+     "colunas": 2,
+     "w": 360,
+     "x": 90,
+     "y": 380,
+     "t": 0
+    }
+   ]
+  },
+  {
+   "texto": "Ao longo do ano, acompanhamos os números *mês a mês*.",
+   "figs": [
+    {
+     "tipo": "grafico",
+     "titulo": "Mês a mês",
+     "x": 165,
+     "y": 410,
+     "esc": 1.55,
+     "anim": "sobe",
+     "t": 0,
+     "id": "graf"
+    }
+   ]
+  },
+  {
+   "texto": "Quando faz falta, juntamos uma *previsão do fecho do ano* ou uma *estimativa do imposto*.",
+   "figs": [
+    {
+     "tipo": "icones",
+     "itens": [
+      [
+       "tendencia",
+       "Previsão<br>do fecho"
+      ],
+      [
+       "calculadora",
+       "Estimativa<br>do imposto"
+      ]
+     ],
+     "marca": false,
+     "passo": 1.2,
+     "colunas": 2,
+     "w": 360,
+     "x": 90,
+     "y": 380,
+     "t": 0
+    }
+   ]
+  },
+  {
+   "texto": "Na Planipax, tudo é revisto por *quem conhece a sua empresa*.",
+   "figs": [
+    {
+     "tipo": "icone",
+     "ico": "equipa",
+     "rotulo": "Revisto pela equipa",
+     "w": 230,
+     "x": 155,
+     "y": 380,
+     "anim": "pop",
+     "t": 0
+    }
+   ]
+  }
+ ],
+ "ritmo": 1.2
+}
